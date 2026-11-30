@@ -4,11 +4,11 @@
 ARG DEBIAN_TAG=trixie-20260918-slim
 
 FROM debian:${DEBIAN_TAG} AS build
-# Release "ngIRCd 28" (tag rel-28). The sha256 is of the release asset
-# ngircd-28.tar.gz; the same bytes are served by the GitHub release and
+# Release "ngIRCd 29" (tag rel-29). The sha256 is of the release asset
+# ngircd-29.tar.gz; the same bytes are served by the GitHub release and
 # by https://ngircd.barton.de/pub/ngircd/.
-ARG NGIRCD_VERSION=28
-ARG NGIRCD_SHA256=d4ae5d4f5f13d136f77e7aaff2cdc80fcd3b9a171ac31c28adbae2f4643c04a8
+ARG NGIRCD_VERSION=29
+ARG NGIRCD_SHA256=f953fcb1278fb49550a846c0514fba2e2c183a57a2202e8fb00c4f4801dfb7c7
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
       ca-certificates curl build-essential libssl-dev zlib1g-dev \
@@ -27,7 +27,7 @@ RUN ./configure --prefix=/opt/ngircd --sysconfdir=/opt/ngircd/etc \
  && make install
 
 FROM debian:${DEBIAN_TAG}
-ARG NGIRCD_VERSION=28
+ARG NGIRCD_VERSION=29
 LABEL org.opencontainers.image.source="https://github.com/MasterBOFH/test-servers" \
       org.opencontainers.image.version="${NGIRCD_VERSION}" \
       org.opencontainers.image.title="ngircd" \
