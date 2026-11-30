@@ -21,7 +21,7 @@ anti-abuse limit turned off.
 | `ircd-hybrid-8` | ircd-hybrid | 8.2.47 | 4442 | 5552 |
 | `ircu2` | ircu (Undernet) | u2.10.12.19 | 4443 | — ¹ |
 | `bahamut` | Bahamut (DALnet) | 2.2.4 | 4444 | 5554 |
-| `ngircd` | ngIRCd | 28 ³ | 4445 | 5555 |
+| `ngircd` | ngIRCd | 29 ³ | 4445 | 5555 |
 | `ircd-ratbox` | ircd-ratbox | 3.0.10 | 4446 | 5556 |
 | `solanum` | Solanum (Libera.Chat) | `03503ff` ² | 4447 | 5557 |
 | `inspircd-4` | InspIRCd | 4.12.1 | 4448 | 5558 |
