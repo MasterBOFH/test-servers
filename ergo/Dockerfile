@@ -5,12 +5,12 @@
 #   docker run --rm -p 4449:4449 -p 5559:5559 ghcr.io/masterbofh/test-servers/ergo:dev
 #
 # The build context is the repository root (for certs/ and motd.txt).
-FROM ghcr.io/ergochat/ergo:v2.19.1@sha256:ef885e44f7fa19101bbbc41baef11dc280dc8107465dccaf6f0860f41b48a682
+FROM ghcr.io/ergochat/ergo:v2.19.2@sha256:3de6ab9335582c76e38c9214dbcab7336be5d2893163c660b9cf91cac7017c0e
 
 LABEL org.opencontainers.image.source="https://github.com/MasterBOFH/test-servers" \
-      org.opencontainers.image.version="2.19.1" \
+      org.opencontainers.image.version="2.19.2" \
       org.opencontainers.image.title="ergo" \
-      org.opencontainers.image.description="Ergo 2.19.1 test server"
+      org.opencontainers.image.description="Ergo 2.19.2 test server"
 
 # The official image runs as root and keeps its config, certs and database
 # in /ircd, which it declares a VOLUME. Everything here lives outside it

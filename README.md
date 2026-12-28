@@ -25,7 +25,7 @@ anti-abuse limit turned off.
 | `ircd-ratbox` | ircd-ratbox | 3.0.10 | 4446 | 5556 |
 | `solanum` | Solanum (Libera.Chat) | `03503ff` ² | 4447 | 5557 |
 | `inspircd-4` | InspIRCd | 4.12.1 | 4448 | 5558 |
-| `ergo` | Ergo | 2.19.1 | 4449 | 5559 |
+| `ergo` | Ergo | 2.19.2 | 4449 | 5559 |
 
 ¹ No native TLS in this version.
 ² Solanum doesn't tag releases; the image pins a commit on its default branch.
