@@ -89,7 +89,7 @@ channels:
 
 # Two opers with every capability, from any host, password "password".
 # Ergo only accepts bcrypt hashes here; this one was generated with
-#   echo password | docker run --rm -i --entrypoint /ircd-bin/ergo ghcr.io/ergochat/ergo:v2.19.1 genpasswd
+#   echo password | docker run --rm -i --entrypoint /ircd-bin/ergo ghcr.io/ergochat/ergo:v2.19.2 genpasswd
 # Opering needs no account login and no client certificate.
 oper-classes:
     "server-admin":
